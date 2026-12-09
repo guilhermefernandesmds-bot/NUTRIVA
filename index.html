@@ -1048,4 +1048,717 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand);box-shadow:0 0
     <p class="note">🕗 <strong>Horário de atendimento:</strong> segunda a sexta, das 8h às 18h (sábados, apenas eventos pontuais anunciados nas redes sociais). Respostas em até 1 dia útil.<br>*Este site é um projeto-modelo: os canais digitais acima são exemplos de configuração e serão substituídos pelos oficiais na implantação.</p>
   </div>
 </section>
-<!--NUTRIVA_TAIL_INICIO-->
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="f-brand">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="13" fill="#1f7a4d"/>
+          <path d="M24 35V12" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+          <ellipse cx="17.8" cy="21.5" rx="4.8" ry="7.6" fill="#fff" transform="rotate(-40 17.8 21.5)"/>
+          <ellipse cx="30.2" cy="25.5" rx="4.4" ry="7" fill="#fff" transform="rotate(35 30.2 25.5)"/>
+          <circle cx="24" cy="10" r="3" fill="#fff"/>
+        </svg>
+        <div class="brand-text" style="margin-bottom:12px">
+          <span class="bt-name">NUTRIVA</span>
+          <span class="bt-sub">cooperativa de alimentação consciente</span>
+        </div>
+        <p>Alimentação consciente, escolhas possíveis. Educação nutricional, prática e comunidade para tornar o "comer bem" acessível a todos.</p>
+        <div class="f-socials">
+          <a href="https://instagram.com/nutriva.coop" target="_blank" rel="noopener" aria-label="Instagram da NUTRIVA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="https://linkedin.com/company/nutriva-coop" target="_blank" rel="noopener" aria-label="LinkedIn da NUTRIVA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://youtube.com/@nutriva.coop" target="_blank" rel="noopener" aria-label="YouTube da NUTRIVA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></a>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Navegação</h4>
+        <nav class="f-links">
+          <a href="#inicio" data-view="view-home">Início</a>
+          <a href="#sobre" data-view="view-sobre">Sobre nós</a>
+          <a href="#servicos" data-view="view-servicos">Nossos serviços</a>
+          <a href="#agendamento" data-view="view-agenda">Agendamento</a>
+          <a href="#contato" data-view="view-contato">Contato</a>
+        </nav>
+      </div>
+      <div class="col">
+        <h4>Serviços</h4>
+        <div class="f-links">
+          <a href="#servicos" data-view="view-servicos">Orientação educativa</a>
+          <a href="#servicos" data-view="view-servicos">Oficinas práticas</a>
+          <a href="#servicos" data-view="view-servicos">Refeições equilibradas</a>
+          <a href="#servicos" data-view="view-servicos">Escolas</a>
+          <a href="#servicos" data-view="view-servicos">Empresas</a>
+          <a href="#servicos" data-view="view-servicos">Comunidade</a>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Fale com a gente</h4>
+        <div class="f-info">
+          <strong>WhatsApp:</strong> (11) 98888-7070<br>
+          <strong>E-mail:</strong> <a href="mailto:contato@nutriva.coop.br">contato@nutriva.coop.br</a><br>
+          <strong>Atendimento:</strong> seg–sex, 8h às 18h<br>
+          <strong>Localização:</strong> centro da cidade (informada na confirmação do agendamento)
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Cooperativa NUTRIVA. Todos os direitos reservados.</span>
+      <span>Feito com 💚 para comunidades mais saudáveis.</span>
+      <p class="disclaimer">Projeto-modelo apresentado como estudo de viabilidade: contatos, perfis e valores exibidos são exemplos de configuração, sujeitos à validação oficial na implantação.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="back-top" id="topBtn" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<div class="chat-widget" id="chatWidget" role="dialog" aria-label="NUTRIBOT — atendimento virtual">
+  <div class="chat-head">
+    <span class="avatar" aria-hidden="true">
+      <svg viewBox="0 0 48 48">
+        <path d="M24 35V12" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+        <ellipse cx="17.8" cy="21.5" rx="4.8" ry="7.6" fill="#fff" transform="rotate(-40 17.8 21.5)"/>
+        <ellipse cx="30.2" cy="25.5" rx="4.4" ry="7" fill="#fff" transform="rotate(35 30.2 25.5)"/>
+        <circle cx="24" cy="10" r="3" fill="#fff"/>
+      </svg>
+    </span>
+    <span class="who">
+      <strong>NUTRIBOT</strong>
+      <small>Assistente virtual · equipe humana quando necessário</small>
+    </span>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Fechar atendimento">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="chat-body" id="chatBody" role="log" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="chat-foot" id="chatForm">
+    <input type="text" id="chatInput" placeholder="Escreva sua mensagem…" autocomplete="off" aria-label="Mensagem para o NUTRIBOT">
+    <button type="submit" aria-label="Enviar mensagem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    </button>
+  </form>
+</div>
+
+<button class="chat-launch" id="chatLaunch" type="button" aria-label="Abrir atendimento com o NUTRIBOT">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 1 0-3.1 6.3L21 19l-.6-2.4A7.9 7.9 0 0 0 21 12Z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+  <span class="badge">0</span>
+</button>
+<script>
+(function(){
+'use strict';
+var $ = function(s,e){ return (e||document).querySelector(s); };
+var $$ = function(s,e){ return Array.prototype.slice.call((e||document).querySelectorAll(s)); };
+var norm = function(s){ return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); };
+var esc = function(s){ return String(s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+var fmt = function(t){ return esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br>'); };
+
+var yearEl = $('#year');
+if(yearEl){ yearEl.textContent = new Date().getFullYear(); }
+
+/* ---------- cabecalho / menu ---------- */
+var header = $('.site-header');
+if(header){
+  window.addEventListener('scroll',function(){ header.classList.toggle('scrolled', window.scrollY > 8); },{passive:true});
+  var menuBtn = $('#menuBtn'), mobileMenu = $('.mobile-menu');
+  if(menuBtn && mobileMenu){
+    menuBtn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var isOpen = mobileMenu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    $$('.m-link', mobileMenu).forEach(function(a){
+      a.addEventListener('click',function(){
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      });
+    });
+    document.addEventListener('click',function(e){
+      if(!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)){
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+}
+
+/* ---------- rotas por view ---------- */
+var VIEWMAP = { inicio:'view-home', sobre:'view-sobre', servicos:'view-servicos', agendamento:'view-agenda', contato:'view-contato' };
+function showView(id, smooth){
+  var found = false;
+  $$('.view').forEach(function(v){
+    var match = (v.id === id);
+    if(match) found = true;
+    v.classList.toggle('active', match);
+  });
+  if(!found) return;
+  $$('.nav-link').forEach(function(a){
+    a.classList.toggle('active', a.getAttribute('data-view') === id);
+  });
+  if(smooth !== false){ window.scrollTo({top:0, behavior:'smooth'}); }
+  try{
+    var key = Object.keys(VIEWMAP).filter(function(k){ return VIEWMAP[k] === id; })[0];
+    history.replaceState(null, '', '#' + key);
+  }catch(err){}
+}
+document.addEventListener('click',function(e){
+  var el = e.target;
+  while(el && el.tagName !== 'A'){ el = el.parentNode; }
+  if(!el || !el.getAttribute) return;
+  var dv = el.getAttribute('data-view');
+  var blank = (el.getAttribute('target') === '_blank');
+  if(dv && !blank){
+    e.preventDefault();
+    showView(dv);
+  }
+});
+(function(){
+  var h = (location.hash || '').slice(1).toLowerCase();
+  var v = VIEWMAP[h];
+  if(v){ setTimeout(function(){ showView(v, false); }, 60); }
+})();
+
+/* ---------- revelar ao rolar ---------- */
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(x){
+      if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); }
+    });
+  }, { threshold:.08, rootMargin:'0px 0px -12px 0px' });
+  $$('.reveal').forEach(function(el,i){ el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+}else{
+  $$('.reveal').forEach(function(el){ el.classList.add('in'); });
+}
+
+/* ---------- botoes "solicitar este servico" ---------- */
+function gotoAgenda(serviceId, labelFallback){
+  showView('view-agenda');
+  var sel = $('#servicoSelect');
+  if(sel){
+    var chosen = null;
+    if(serviceId){
+      $$('option',sel).forEach(function(o){ if(o.value === serviceId) chosen = o; });
+    }
+    if(!chosen && labelFallback){
+      var want = norm(labelFallback);
+      $$('option',sel).forEach(function(o){
+        if(chosen) return;
+        var t = norm(o.textContent);
+        if(want.indexOf(t) > -1 || t.indexOf(want) > -1) chosen = o;
+      });
+    }
+    if(chosen){ sel.value = chosen.value; }
+    sel.classList.remove('flash'); void sel.offsetWidth; sel.classList.add('flash');
+    setTimeout(function(){ sel.classList.remove('flash'); }, 950);
+  }
+  var nm = $('#nomeInput');
+  if(nm){ setTimeout(function(){ nm.focus(); }, 260); }
+}
+$$('[data-request]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var card = btn.closest('.svc-card');
+    var lbl = '';
+    if(card){
+      var h3 = card.querySelector('.svc-titles h3');
+      if(h3) lbl = h3.textContent;
+    }
+    gotoAgenda(btn.getAttribute('data-request'), lbl);
+  });
+});
+
+/* ---------- formulario de agendamento ---------- */
+var form = $('#agendaForm');
+if(form){
+  var di = $('#dataInput');
+  if(di){
+    var d0 = new Date(); d0.setHours(0,0,0,0);
+    var p2 = function(n){ return (n < 10 ? '0' : '') + n; };
+    di.min = d0.getFullYear() + '-' + p2(d0.getMonth()+1) + '-' + p2(d0.getDate());
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var F = {
+      nome: $('#nomeInput'), email: $('#emailInput'), fone: $('#foneInput'),
+      servico: $('#servicoSelect'), data: $('#dataInput'), hora: $('#horaSelect'),
+      msg: $('#msgInput'), consent: $('#consentCheck')
+    };
+    var erros = [];
+    if(!F.nome.value.trim()) erros.push(['errNome', F.nome]);
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(F.email.value)) erros.push(['errEmail', F.email]);
+    if(F.fone.value.replace(/\D/g,'').length < 10) erros.push(['errFone', F.fone]);
+    if(!F.servico.value) erros.push(['errServico', F.servico]);
+    if(!F.data.value) erros.push(['errData', F.data]);
+    if(!F.hora.value) erros.push(['errHora', F.hora]);
+    if(!F.consent.checked) erros.push(['errConsent', F.consent]);
+    $$('.err', form).forEach(function(el){ el.classList.remove('show'); });
+    if(erros.length){
+      erros.forEach(function(pr){ var el = document.getElementById(pr[0]); if(el) el.classList.add('show'); });
+      var first = erros[0][1]; if(first && first.focus) first.focus();
+      return;
+    }
+    var sOpt = F.servico.selectedOptions[0] ? F.servico.selectedOptions[0].textContent : F.servico.value;
+    var dp = F.data.value.split('-');
+    var dNice = dp[2] + '/' + dp[1] + '/' + dp[0];
+    var hOpt = F.hora.selectedOptions[0] ? F.hora.selectedOptions[0].textContent : F.hora.value;
+    var rows = [
+      ['Serviço', sOpt], ['Data', dNice], ['Horário', hOpt],
+      ['Nome', F.nome.value.trim()], ['E-mail', F.email.value.trim()], ['Telefone / WhatsApp', F.fone.value.trim()]
+    ];
+    if(F.msg.value.trim()) rows.push(['Mensagem', F.msg.value.trim()]);
+    var sum = $('#successSummary');
+    if(sum){
+      sum.innerHTML = rows.map(function(r){
+        return '<div class="sum-row"><span class="k">' + esc(r[0]) + '</span><span class="v">' + esc(r[1]) + '</span></div>';
+      }).join('');
+    }
+    var plain = rows.map(function(r){ return r[0] + ': ' + r[1]; }).join('\n');
+    var wq = $('#waQuick');
+    if(wq){ wq.href = 'https://wa.me/5511988887070?text=' + encodeURIComponent('Olá! Vim pelo site da NUTRIVA.\nMinha solicitação:\n' + plain); }
+    form.style.display = 'none';
+    var sc = $('#successCard');
+    if(sc) sc.classList.add('show');
+    function resetUi(){
+      if(sc) sc.classList.remove('show');
+      form.style.display = '';
+      form.reset();
+      $$('.err', form).forEach(function(el){ el.classList.remove('show'); });
+      if(wq) wq.href = '#';
+      var nn = $('#nomeInput'); if(nn) nn.focus();
+    }
+    var again = $('#againBtn'), clearB = $('#clearBtn');
+    if(again) again.addEventListener('click', resetUi);
+    if(clearB) clearB.addEventListener('click', resetUi);
+  });
+}
+
+/* ---------- aviso rapido e topo ---------- */
+function showToast(msg){
+  var t = $('#toast');
+  if(!t) return;
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(showToast._h);
+  showToast._h = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+}
+var topBtn = $('#topBtn');
+if(topBtn){
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click',function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+}
+/* =====================================================
+   NUTRIBOT - assistente virtual
+   ===================================================== */
+var WA_LINK = 'https://wa.me/5511988887070';
+var SERVICE_LIST = [
+  { id:'orientacao', label:'Orientação nutricional educativa' },
+  { id:'oficinas', label:'Oficinas de alimentação saudável' },
+  { id:'refeicoes', label:'Organização de refeições equilibradas' },
+  { id:'escolas', label:'Educação alimentar em escolas' },
+  { id:'empresas', label:'Projetos para empresas e organizações' },
+  { id:'comunitarias', label:'Atividades comunitárias' }
+];
+var TIME_SLOTS = ['09:00','10:30','14:00','15:30','18:30'];
+var MAIN_CHIPS = ['Quem é a NUTRIVA?','Nossos serviços','Como funcionam as oficinas','Quero agendar','Horários'];
+var WELCOME_MSG = '**Olá! Eu sou o NUTRIBOT** 🌱\nAssistente virtual da cooperativa NUTRIVA.\nPosso tirar dúvidas gerais sobre alimentação consciente, apresentar nossos serviços e oficinas e ajudar você a pedir um agendamento.\nO que você gostaria de saber hoje?';
+
+var CHAT = {
+  el: $('#chatWidget'), body: $('#chatBody'), form: $('#chatForm'),
+  input: $('#chatInput'), chipsBox: $('#chips'), launch: $('#chatLaunch')
+};
+var chatBadge = CHAT.launch ? CHAT.launch.querySelector('.badge') : null;
+var chatOpen = false, botStarted = false, flow = null, typingEl = null, unreadCount = 0;
+
+function nowHM(){
+  var d = new Date(), p = function(n){ return (n < 10 ? '0' : '') + n; };
+  return p(d.getHours()) + ':' + p(d.getMinutes());
+}
+function scrollChatDown(){ if(CHAT.body) CHAT.body.scrollTop = CHAT.body.scrollHeight; }
+function addMe(txt){
+  if(!CHAT.body) return;
+  var box = document.createElement('div'); box.className = 'msg me';
+  var b = document.createElement('div'); b.className = 'bubble'; b.textContent = txt;
+  box.appendChild(b); CHAT.body.appendChild(box); scrollChatDown();
+}
+function showTyping(){
+  if(!CHAT.body || typingEl) return;
+  typingEl = document.createElement('div'); typingEl.className = 'msg bot typing';
+  typingEl.innerHTML = '<div class="bubble"><span class="dots"><i></i><i></i><i></i></span></div>';
+  CHAT.body.appendChild(typingEl); scrollChatDown();
+}
+function hideTyping(){
+  if(typingEl && typingEl.parentNode) typingEl.parentNode.removeChild(typingEl);
+  typingEl = null;
+}
+function updateBadge(){
+  if(!chatBadge) return;
+  if(chatOpen || unreadCount === 0){ chatBadge.style.display = 'none'; }
+  else {
+    chatBadge.style.display = 'flex';
+    chatBadge.textContent = unreadCount > 9 ? '9+' : String(unreadCount);
+  }
+}
+function pushRaw(html, delay){
+  hideTyping();
+  setTimeout(function(){
+    if(!CHAT.body) return;
+    var box = document.createElement('div'); box.className = 'msg bot';
+    var b = document.createElement('div'); b.className = 'bubble';
+    b.innerHTML = html + '<span class="meta">' + nowHM() + '</span>';
+    box.appendChild(b); CHAT.body.appendChild(box); scrollChatDown();
+    if(!chatOpen){ unreadCount++; updateBadge(); }
+  }, delay == null ? (550 + Math.random() * 400) : delay);
+}
+function botSay(text, delay){ showTyping(); pushRaw(fmt(text), delay); }
+function botSayRaw(html, delay){ showTyping(); pushRaw(html, delay); }
+function renderChips(list){
+  if(!CHAT.chipsBox) return;
+  CHAT.chipsBox.innerHTML = '';
+  (list || []).forEach(function(item){
+    var txt = item, link = null;
+    var idx = item.indexOf('|');
+    if(idx > -1){ txt = item.slice(0, idx); link = item.slice(idx + 1); }
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'chip'; btn.textContent = txt;
+    btn.addEventListener('click', function(){
+      if(link){ window.open(link, '_blank', 'noopener'); }
+      else { handleUser(txt); }
+    });
+    CHAT.chipsBox.appendChild(btn);
+  });
+}
+function openBot(){
+  chatOpen = true;
+  if(CHAT.el) CHAT.el.classList.add('open');
+  unreadCount = 0; updateBadge();
+  if(!botStarted){
+    botStarted = true;
+    setTimeout(function(){ botSay(WELCOME_MSG); renderChips(MAIN_CHIPS); }, 260);
+  }
+  setTimeout(function(){ if(CHAT.input) CHAT.input.focus(); }, 220);
+}
+function closeBot(){
+  chatOpen = false;
+  if(CHAT.el) CHAT.el.classList.remove('open');
+}
+function toggleBot(){ if(chatOpen) closeBot(); else openBot(); }
+function handleUser(text){
+  addMe(text);
+  try{ respond(text); }
+  catch(err){
+    botSay('Ops! Algo falhou por aqui 😅 Pode tentar novamente ou tocar em uma opção abaixo?', 200);
+    renderChips(MAIN_CHIPS);
+  }
+}
+
+/* ---------- motor de respostas ---------- */
+var HANDOFF_KEYS = [
+  ['diabetes',4],['insulina',4],['pressao alta',4],['hipertensao',4],['colesterol alto',4],
+  ['doenca',3],['cronica',3],['medicament',4],['dosagem',4],['cirurgi',4],['internac',4],
+  ['sintoma',4],['desmai',4],['emergencia',4],['gravid',4],['gestant',4],['cancer',4],
+  ['quimio',4],['transplante',4],['hemodialise',4],['hepatite',4],['hiv',4],['autoimune',4],
+  ['celiaca',4],['crohn',4],['lupus',4],['compulsao alimentar',4],['transtorno alimentar',4],
+  ['depressao',4],['ansiedade',4],['suicidio',4],['tratamento medico',4],['prescri',4],
+  ['receita medica',4],['clinico',3]
+];
+var RULES = [
+  { id:'agendar', keys:[['agendar',3],['agendament',3],['marcar',2],['sessao',1],['quero',1],['solicitar',2],['inscric',2],['participar',2],['reservar',2],['vaga',2]], act:function(){ startAgendaFlow(); } },
+  { id:'contato', keys:[['contato',3],['whatsapp',3],['telefone',2],['endereco',2],['onde fica',2],['email',3],['e-mail',3],['redes sociais',3],['instagram',2],['linkedin',2],['youtube',2]], act:function(){ answerContato(); } },
+  { id:'horario', keys:[['horario',3],['funcionamento',3],['atendem',2],['que horas',2],['periodo',1],['dias uteis',2],['sabado',2]], act:function(){ answerHorario(); } },
+  { id:'apresentacao', keys:[['quem sao',3],['quem e',3],['conhecer',2],['sobre voces',2],['cooperativa',2],['nutriva',1],['historia',2],['missao',2],['visao',2],['valores',2]], act:function(){ answerApresentacao(); } },
+  { id:'servicos', keys:[['servico',3],['oferece',2],['oferecemos',2],['atividad',2],['atendimento',1],['trabalham',1],['tipos',1],['como funciona',2],['como funciona?',2]], act:function(){ answerServicos(); } },
+  { id:'oficinas', keys:[['oficina',3],['culinaria',2],['cozinha',2],['aula pratica',2],['turma',2],['mão na massa',2],['mao na massa',2]], act:function(){ answerOficinas(); } },
+  { id:'orientacao', keys:[['orientacao',3],['nutricionista',2],['educacao alimentar',3],['nutricao',2],['acompanhamento',1],['consulta',2],['conversa guiada',2]], act:function(){ answerOrientacao(); } },
+  { id:'refeicoes', keys:[['refeicao',3],['refeicoes',3],['marmita',2],['comida pronta',3],['prato equilibrado',2],['cardapio',2],['organizacao semanal',2]], act:function(){ answerRefeicoes(); } },
+  { id:'escolas', keys:[['escola',4],['escolar',4],['professor',2],['criancas',2],['infancia',2],['pedagogic',2],['coordenacao',2]], act:function(){ answerEscolas(); }},
+  { id:'empresas', keys:[['empresa',3],['corporativ',3],['colaborador',2],['bem-estar',2],['qualidade de vida',2],['recursos humanos',2]], act:function(){ answerEmpresas(); } },
+  { id:'comunitarias', keys:[['comunitari',4],['comunidade',3],['bairro',2],['vizinh',2],['mutirao',2],['coletivo',2],['horta',2],['feira',2]], act:function(){ answerComunitarias(); }},
+  { id:'faq_desperdicio', keys:[['desperdicio',3],['jogar comida',3],['sobras',2],['aproveitamento integral',3],['compost',2]], act:function(){ answerFaqDesperdicio(); } },
+  { id:'faq_rotulos', keys:[['rotulo',3],['rotulagem',3],['embalagem',2],['ingredientes',2],['aditivo',2]], act:function(){ answerFaqRotulos(); } },
+  { id:'faq_acucar', keys:[['acucar',3],['doces',2],['refrigerante',3],['bebidas acucaradas',3],['suco de caixinha',2]], act:function(){ answerFaqAcucar(); } },
+  { id:'faq_processados', keys:[['processad',3],['industrializad',3],['fast food',2],['salgadinho',2],['embutido',2],['ultraprocessad',3]], act:function(){ answerFaqProcessados(); } },
+  { id:'faq_gluten', keys:[['gluten',3],['lactose',3],['intolerancia',3],['alergia alimentar',3],['sem gluten',3],['zero lactose',3]], act:function(){ answerFaqGluten(); } },
+  { id:'faq_criancas', keys:[['crianca',2],['filho',2],['filha',2],['bebe',2],['nao come',2],['aceitam novos',1]], act:function(){ answerFaqCriancas(); } },
+  { id:'faq_custo', keys:[['custo',2],['custa',2],['quanto custa',3],['preco',2],['valor',2],['pago',2],['gratuit',2],['sem dinheiro',3],['baixa renda',3],['barato',2],['acessivel',2],['caro',2],['bolso',2],['social',1]], act:function(){ answerFaqCusto(); }},
+  { id:'faq_consciente', keys:[['alimentacao consciente',3],['mindful',2],['comer devagar',2],['mastigar',2],['atencao plena',2],['saborear',2]], act:function(){ answerFaqConsciente(); } },
+  { id:'soft_dietas', keys:[['emagrecer',3],['perder peso',3],['detox',3],['dieta',2],['peso',2],['cardapio semanal',2]], act:function(){ answerSoftDietas(); } },
+  { id:'thanks', keys:[['obrigad',2],['valeu',2],['tchau',2],['ate logo',2],['agradeco',2],['gratid',2]], act:function(){ answerThanks(); } }
+];
+function scoreKeys(keys, t){
+  var s = 0;
+  for(var i = 0; i < keys.length; i++){
+    if(t.indexOf(keys[i][0]) > -1) s += keys[i][1];
+  }
+  return s;
+}
+function respond(raw){
+  var t = norm(raw).trim();
+  var gRx = /^(oi|ola|ol[aá]|opa|bom dia|boa tarde|boa noite)/;
+  if(gRx.test(t) && t.length < 32){ answerGreeting(); return; }
+  if(typeof AGENDA !== 'undefined' && AGENDA.stage >= 0 && AGENDA.stage <= 6){ stepFlow(t, raw); return; }
+  if(scoreKeys(HANDOFF_KEYS, t) >= 3){ offerHandoff(); return; }
+  var best = null, bestScore = 0;
+  for(var i = 0; i < RULES.length; i++){
+    var sc = scoreKeys(RULES[i].keys, t);
+    if(sc > bestScore){ bestScore = sc; best = RULES[i]; }
+  }
+  if(best && bestScore >= 2){ best.act(); }
+  else { answerFallback(); }
+}
+/* ---------- respostas gerais ---------- */
+function answerGreeting(){
+  botSay('Oi! Que bom ter você por aqui 😊\nEu sou o NUTRIBOT, assistente virtual da NUTRIVA.\nPosso explicar nossos serviços, contar como funcionam as oficinas e ajudar a solicitar um agendamento.\nSobre o que você quer saber?');
+  renderChips(MAIN_CHIPS);
+}
+function answerApresentacao(){
+  botSay('**A NUTRIVA é uma cooperativa de alimentação consciente** 🌱\nExistimos para tornar a informação nutricional clara e o comer saudável acessível a todos — sem culpa e sem fórmulas mágicas, com educação e prática.\nNa rotina, fazemos isso por meio de:\n- Orientações nutricionais educativas;\n- Oficinas de alimentação saudável;\n- Programas em escolas e empresas;\n- Atividades comunitárias.\nComo cooperativa, decisões e resultados são compartilhados democraticamente entre quem participa 💚\nQuer conhecer algum serviço específico?');
+  renderChips(['Nossos serviços','Como funcionam as oficinas','Quero agendar']);
+}
+function answerServicos(){
+  botSay('**Conheça nossos seis caminhos de cuidado educativo** 💚\n1. **Orientação nutricional educativa** — conversas guiadas para pessoas e famílias (referência: R$ 160 por sessão educativa).\n2. **Oficinas de alimentação saudável** — turmas abertas ou fechadas, com muita prática.\n3. **Organização de refeições equilibradas** — planejamento semanal, compras e preparo.\n4. **Educação alimentar em escolas** — projetos lúdicos por faixa etária.\n5. **Projetos para empresas e organizações** — trilhas educativas sob medida.\n6. **Atividades comunitárias** — gratuitas ou simbólicas conforme edital vigente.\nTodos os serviços têm caráter educativo; condutas clínicas individuais são encaminhadas a nutricionista habilitado.\nQual desses interessa mais a você?');
+  renderChips(['Orientação educativa','Oficinas','Escolas','Empresas','Comunidade','Quero agendar']);
+}
+function answerOficinas(){
+  botSay('**Como funcionam as oficinas** 🍳\nSão encontros práticos em grupos pequenos (até 12 pessoas), conduzidos por nutricionistas e cozinheiros da cooperativa.\nCada oficina tem três momentos:\n1. **Conversa guiada** — objetivos e dúvidas do grupo;\n2. **Mão na massa** — compras inteligentes, leitura de rótulos e receitas equilibradas com ingredientes acessíveis e locais;\n3. **Tira-dúvidas final** com material de apoio digital.\nFormato: 2 a 3 horas, presencial ou online; turmas abertas ao público ou fechadas para escolas e empresas.\nReferências: R$ 180 por pessoa em turmas abertas; grupos fechados recebem proposta personalizada.\nQuer reservar uma vaga?');
+  renderChips(['Ver outros serviços','Quero agendar']);
+}
+function answerOrientacao(){
+  botSay('**Orientação nutricional educativa** 🥗\nÉ uma conversa guiada — sem dieta pronta nem promessa milagrosa. Entendemos sua rotina real, seu acesso aos alimentos e seus objetivos, e montamos estratégias possíveis juntos.\nCostuma acontecer em 2 a 4 encontros: primeiros passos; planejamento de compras e rótulos; técnicas de cozinha; acompanhamento.\nImportante: nosso trabalho é educativo. Não fazemos diagnóstico nem prescrição individualizada; casos específicos são encaminhados a nutricionista habilitado.\nReferência: R$ 160 por sessão educativa. Posso te ajudar a pedir um horário 😉');
+  renderChips(['Quero agendar','Como funcionam as oficinas']);
+}
+function answerRefeicoes(){
+  botSay('**Organização de refeições equilibradas** 🍽️\nPara quem quer praticidade sem cair no ultraprocessado, trabalhamos:\n- Cardápio semanal simples, com ingredientes acessíveis;\n- Lista de compras inteligente e aproveitamento integral dos alimentos;\n- Preparo em lote e congelamento correto;\n- Combinações equilibradas: proteínas, cereais, leguminosas e hortaliças.\nInclui encontro prático e guia visual de referência.\nQuando houver projetos vigentes, também podemos oferecer refeições prontas subsidiadas na comunidade.\nVamos organizar a sua semana?');
+  renderChips(['Quero agendar','Reduzir desperdício']);
+}
+function answerHorario(){
+  botSay('**Nosso horário de atendimento** 🕗\n- Segunda a sexta-feira, das 8h às 18h;\n- Sábados: apenas eventos pontuais divulgados nas redes sociais;\n- Respostas em até 1 dia útil nos canais humanos.\nPelo site você pode falar comigo, o NUTRIBOT, a qualquer hora — mas lembre-se: eu apoio informação geral e educação; para casos individuais, encaminho aos profissionais habilitados 😉');
+  renderChips(['Canais de contato','Quero agendar']);
+}
+function answerContato(){
+  botSay('**Canais oficiais de contato** 💬\n- **WhatsApp:** (11) 98888-7070 — abra direto pela página Contato;\n- **E-mail:** contato@nutriva.coop.br;\n- **Redes sociais:** Instagram, LinkedIn e YouTube (@nutriva.coop);\n- **Localização:** espaço cooperativo no centro da cidade — endereço informado após o agendamento.\nAh, e sim: este chat aqui também serve para tirar dúvidas gerais!');
+  renderChips(['Quero agendar','Falar sobre outro assunto']);
+}
+function answerThanks(){
+  botSay('Imagina! Foi muito bom conversar com você 💚\nSe precisar de mais alguma coisa, é só chamar — estou sempre por aqui.\nAté breve!');
+  renderChips(['Sim, quero agendar','Ver serviços']);
+}
+function answerFallback(){
+  botSay('Boa pergunta! Por aqui consigo ajudar com bastante coisa 🌿\nSou especialista em: apresentar a NUTRIVA, explicar serviços e oficinas, dar dicas gerais de alimentação consciente e ajudar você a solicitar um agendamento.\nMe conta o que você procura:');
+  renderChips(MAIN_CHIPS);
+}
+/* ---------- duvidas frequentes ---------- */
+function answerFaqDesperdicio(){
+  botSay('**Reduzir desperdício começa em casa, com pequenas rotinas** ♻️\n- Planeje a semana usando o que já existe na geladeira;\n- Compre frutas e verduras da estação (mais saborosas e baratas);\n- Prepare em lote e congele em porções pequenas;\n- Reaproveite cascas, talos e folhas em caldos e bolinhos;\n- Faça compostagem doméstica, mesmo em apartamento.\nEm nossas oficinas essas técnicas fazem parte do roteiro — e rendem economia real no fim do mês 😉');
+  renderChips(['Quero agendar','Voltar ao início']);
+}
+function answerFaqRotulos(){
+  botSay('**Entender rótulos fica fácil em 3 passos** 📋\n1. A lista de ingredientes vem em ordem decrescente: se açúcar ou farinha refinada aparecem cedo, pense duas vezes;\n2. Compare a porção informada com o tamanho do pacote inteiro;\n3. Alergênicos são destacados em negrito pela lei brasileira — fique de olho.\nRótulo serve para te dar poder de escolha, não para gerar medo. Se tiver dúvida sobre algum produto, leve-o numa das nossas oficinas e analisamos juntos.');
+  renderChips(['Como funcionam as oficinas','Outra dúvida']);
+}
+function answerFaqAcucar(){
+  botSay('**Sobre açúcar e bebidas doces** 🧋\nBebidas açucaradas estão entre os maiores fornecedores de açúcar escondido no dia a dia. Trocar por água, chás caseiros ou sucos integrais sem açúcar já reduz bastante o consumo.\nNão precisa cortar tudo de uma vez: reduza aos poucos e perceba seu paladar se readaptando em poucas semanas.\nÁgua é a bebida universal do cuidado — simples assim 💧');
+  renderChips(['Outra dica','Quero agendar']);
+}
+function answerFaqProcessados(){
+  botSay('**Ultraprocessados: identifique pela lista de ingredientes** 🔍\nSalgadinhos de pacote, refrigerantes, embutidos e pratos congelados prontos costumam trazer vários aditivos e nomes difíceis de pronunciar.\nPrefira preparos caseiros e versões minimamente processadas (grãos, leite pasteurizado, carnes resfriadas).\nFast food ocasional não destrói nada — o problema é a frequência. O equilíbrio mora na rotina, não na exceção.');
+  renderChips(['Organizar refeições','Ver oficinas']);
+}
+function answerFaqGluten(){
+  botSay('**Glúten, lactose e alergias exigem avaliação profissional** ⚠️\nSinais frequentes merecem investigação clínica adequada antes de excluir qualquer alimento por conta própria.\nExclusões mal conduzidas podem criar carências nutricionais — e interpretar exames depende de formação específica.\nA rotulagem obrigatória ajuda: procure os destaques de alergênicos nas embalagens.\nNosso papel aqui é educação; recomendamos passar por um nutricionista habilitado para orientação personalizada.');
+  renderChips(['Quero agendar','Ver serviços']);
+}
+function answerFaqCriancas(){
+  botSay('**Crianças na cozinha: convite funciona melhor que cobrança** 👧\nPequenos hábitos moldam o futuro — envolver a criança no preparo aumenta a chance dela experimentar novos alimentos.\nFaça combinados claros: experimenta primeiro, decide depois. Tarefas pequenas ajudam: lavar hortaliças, misturar, montar o prato.\nSabores novos pedem paciência: reapresentações repetidas funcionam melhor do que insistência única.\nTambém temos atividades voltadas a escolas e famílias. Quer saber mais?');
+  renderChips(['Educação em escolas','Como funcionam as oficinas']);
+}
+function answerFaqCusto(){
+  botSay('**Comer bem cabe no bolso — estratégia importa mais do que dinheiro** 💰\n- Prefira feiras no fim do dia e produtos da estação;\n- Compre a granel e cozinhe em casa;\n- Planeje a semana: evita compras por impulso e desperdício;\n- Aposte em cortes acessíveis, ovos e leguminosas secas (rendem muito!).\nExistem ainda opções gratuitas ou de custo simbólico nos projetos da NUTRIVA conforme edital vigente.\nNas oficinas mostramos como fazer isso render na prática.');
+  renderChips(['Como funcionam as oficinas','Quero agendar']);
+}
+function answerFaqConsciente(){
+  botSay('**Alimentação consciente é prestar atenção no como e no porquê você come** 🌿\nEnvolve reconhecer sinais de fome e saciedade, comer devagar, apreciar sabores e escolher combinações que façam sentido para a sua vida real.\nPrática simples para começar: em uma refeição do dia, coma sem pressa e perceba aromas, texturas e a saciedade chegando.\nSem culpa e sem drama — escolhas possíveis são isso.');
+  renderChips(['Oficinas de alimentação','Programas em escolas']);
+}
+function answerSoftDietas(){
+  botSay('**Vamos combinar assim: nenhum detox substitui constância e boa nutrição.** 🙂\nPerda de peso sustentável acontece com déficit energético suave, comida de verdade, sono adequado e movimento — não com fórmulas rápidas.\nAlerta importante: planos restritivos e promessas de detox vendidos por aí frequentemente causam efeito rebote e riscos.\nSe esse objetivo é pessoal, recomendo avaliar com nutricionista habilitado para um plano seguro e individualizado.\nPosso contribuir hoje com organização de refeições e listas de compras — quer aprender a montar sua semana?');
+  renderChips(['Quero agendar','Reduzir desperdício']);
+}
+function offerHandoff(){
+  botSay('Percebi que este ponto merece cuidado especializado 💚\nQuestões de saúde específicas precisam de acompanhamento de nutricionista ou médico habilitado — a atuação da NUTRIVA é educativa e preventiva: não fazemos diagnósticos nem prescrições.\nQuer que nossa equipe humana converse com você sobre isso?', 650);
+  renderChips(['Sim, quero falar com a equipe','Prefiro só informações gerais']);
+}
+function answerEscolas(){
+  botSay('**Educação alimentar em escolas** 🏫\nProjetos lúdicos por faixa etária: hortas pedagógicas, oficinas de degustação, contações de histórias sobre alimentos e jogos de rótulos. Professores recebem material de apoio para o tema seguir vivo ao longo do semestre, e podemos formar equipes para conversas com as famílias.\nReferência: projetos a partir de R$ 2.500 por trimestre (até 4 turmas), ajustáveis conforme edital público.\nQuer construir uma parceria com sua escola?');
+  renderChips(['Quero agendar','Conhecer outros serviços']);
+}
+function answerEmpresas(){
+  botSay('**Projetos para empresas e organizações** 💼\nTrilhas educativas sob medida para equipes: palestras práticas, desafio de 21 dias, oficina de marmita equilibrada e cartilhas para o dia a dia corporativo. Os encontros cabem no horário de trabalho (presenciais ou online) e podem incluir avaliação de impacto junto ao RH.\nReferência: programas a partir de R$ 3.800 (trilha completa para até 120 pessoas).\nQuer receber uma proposta personalizada?');
+  renderChips(['Quero agendar','Ver atividades comunitárias']);
+}
+function answerComunitarias(){
+  botSay('**Atividades comunitárias** 🤝\nFeiras de troca de sementes, mutirões de horta, cozinhas coletivas e rodas de conversa nos bairros — boa parte gratuita ou de custo simbólico, conforme editais e parcerias locais vigentes.\nMoradores também podem propor atividades conjuntas: juntos definimos calendário, espaço e responsáveis.\nQuer conferir a agenda aberta deste mês?');
+  renderChips(['Quero agendar','Como funcionam as oficinas']);
+}
+function startAgendaFlow(){
+  agendaIntro();
+}
+
+/* =====================================================
+   FLUXO DE AGENDAMENTO PELO CHAT
+   ===================================================== */
+var AGENDA = { stage: -1, data: {} };
+function fmtDataBR(iso){ var p = iso.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+function prettyService(v){
+  var hit = null;
+  SERVICE_LIST.forEach(function(s){ if(s.id === v) hit = s.label; });
+  return hit || v;
+}
+function maskPhone(raw){
+  var dg = String(raw).replace(/\D/g,'');
+  if(dg.length === 10) return '(' + dg.slice(0,2) + ') ' + dg.slice(2,6) + '-' + dg.slice(6);
+  if(dg.length === 11) return '(' + dg.slice(0,2) + ') ' + dg.slice(2,7) + '-' + dg.slice(7);
+  return raw.trim();
+}
+function todayISO(){
+  var d = new Date(), p = function(n){ return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate());
+}
+function parseDateBR(txt){
+  var m = txt.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if(m){
+    var dd = parseInt(m[1],10), mm = parseInt(m[2],10), yy = parseInt(m[3],10);
+    var dt = new Date(yy, mm-1, dd);
+    if(dt.getFullYear() === yy && dt.getMonth() === mm-1 && dt.getDate() === dd) return dt;
+  }
+  m = txt.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(m) return new Date(parseInt(m[1],10), parseInt(m[2],10)-1, parseInt(m[3],10));
+  return null;
+}
+function isBusinessDay(dt){ var h = dt.getDay(); return h !== 0 && h !== 6; }
+function agendaIntro(){
+  AGENDA = { stage: 0, data: { service:'', name:'', email:'', phone:'', date:'', time:'', notes:'', proto: '' } };
+  botSay('Perfeito! Vamos montar seu pedido de agendamento em poucos passos.\nTodos os atendimentos são educativos; a confirmação definitiva é feita pela nossa equipe humana.\nPrimeiro: qual serviço você deseja?', 400);
+  renderChips(SERVICE_LIST.map(function(s){ return s.label; }));
+}
+function stepFlow(t, raw){
+  var d = AGENDA.data;
+  if(/^(cancela|voltar|sair|parar|desistir)/i.test(t)){
+    AGENDA.stage = -1;
+    botSay('Tudo bem, fluxo encerrado sem problemas. Se quiser recomeçar depois, é só pedir “quero agendar”.', 350);
+    renderChips(MAIN_CHIPS);
+    return;
+  }
+  if(AGENDA.stage === 0){
+    var chosen = null, nt = norm(t);
+    SERVICE_LIST.forEach(function(s){ if(chosen == null && nt.indexOf(norm(s.label)) > -1) chosen = s.id; });
+    if(chosen == null){
+      var keys = ['orientacao','oficinas','refeicoes','escolas','empresas','comunitarias'];
+      for(var i = 0; i < keys.length; i++){ if(nt.indexOf(keys[i]) > -1) chosen = keys[i]; }
+    }
+    if(chosen == null){
+      botSay('Não consegui identificar o serviço ainda 🙂 Pode tocar em um dos botões abaixo ou escrever palavras-chave como “oficina”, “escola” ou “refeição”?');
+      return;
+    }
+    d.service = chosen;
+    AGENDA.stage = 1;
+    botSay('Ótima escolha! Como podemos te chamar? (nome completo)', 350);
+    renderChips([]);
+    return;
+  }
+  if(AGENDA.stage === 1){
+    if(t.length < 2){ botSay('Pode repetir o nome? Preciso dele para registrar o atendimento.', 300); return; }
+    d.name = raw.trim();
+    AGENDA.stage = 2;
+    botSay('Obrigado, ' + d.name.split(' ')[0] + '! Agora informe um e-mail para receber a confirmação.', 350);
+    return;
+  }
+  if(AGENDA.stage === 2){
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(t)){ botSay('Esse e-mail parece incompleto. Pode conferir? O formato é nome@dominio.com.br', 300); return; }
+    d.email = t.trim().toLowerCase();
+    AGENDA.stage = 3;
+    botSay('Agora seu WhatsApp ou telefone, com DDD. Ex.: (11) 90000-0000', 350);
+    return;
+  }
+  if(AGENDA.stage === 3){
+    var dg = t.replace(/\D/g,'');
+    if(dg.length < 10 || dg.length > 13){ botSay('Preciso de um telefone válido com DDD, ex.: (11) 90000-0000', 300); return; }
+    d.phone = maskPhone(t);
+    AGENDA.stage = 4;
+    botSay('Perfeito. Que DATA você prefere? Escreva no formato dia/mês/ano. Ex.: 15/01/2026', 350);
+    return;
+  }
+  if(AGENDA.stage === 4){
+    var dt = parseDateBR(t);
+    if(!dt){ botSay('Formato não reconhecido. Use dia/mês/ano, por favor. Ex.: 15/01/2026', 300); return; }
+    var lim = new Date(todayISO() + 'T12:00:00');
+    if(dt.getTime() < lim.getTime()){ botSay('Essa data já passou. Informe uma data futura, por gentileza.', 300); return; }
+    if(!isBusinessDay(dt)){ botSay('Atendemos de segunda a sexta. Prefere outra data próxima? Você pode indicar um sábado se preferir que a equipe avalie.', 320); }
+    d.date = dt.getFullYear() + '-' + ((dt.getMonth()+1) < 10 ? '0' : '') + (dt.getMonth()+1) + '-' + (dt.getDate() < 10 ? '0' : '') + dt.getDate();
+    AGENDA.stage = 5;
+    botSay('Anotei ' + fmtDataBR(d.date) + '. Qual horário fica melhor para você?', 350);
+    renderChips(TIME_SLOTS);
+    return;
+  }
+  if(AGENDA.stage === 5){
+    var hhmm = t.match(/^(\d{1,2}):(\d{2})/);
+    if(!hhmm){ botSay('Informe o horário assim: 09:00, 10:30, 14:00, 15:30 ou 18:30 (ou toque em um dos horários acima).', 300); return; }
+    d.time = (parseInt(hhmm[1],10) < 10 ? '0' : '') + parseInt(hhmm[1],10) + ':' + hhmm[2];
+    AGENDA.stage = 6;
+    botSay('Excelente! Quer deixar alguma observação para a equipe? Se preferir, confirme direto com “sem observações”.', 350);
+    renderChips(['Sem observações, confirmar']);
+    return;
+  }
+  if(AGENDA.stage === 6){
+    if(/sem observa/i.test(t) || t.length === 0){ d.notes = ''; }
+    else { d.notes = raw.trim(); }
+    AGENDA.proto = 'NV' + String(Date.now()).slice(-6);
+    AGENDA.stage = 7;
+    var lines = [
+      '**Resumo da solicitação** #' + AGENDA.proto,
+      'Serviço: ' + prettyService(d.service),
+      'Data: ' + fmtDataBR(d.date) + ' · Horário: ' + d.time,
+      'Nome: ' + d.name,
+      'E-mail: ' + d.email,
+      'Telefone: ' + d.phone
+    ];
+    if(d.notes) lines.push('Observação: ' + d.notes);
+    lines.push('Status: aguardando confirmação da equipe humana (até 1 dia útil).');
+    botSay(lines.join('\n'), 500);
+    botSay('Recebi tudo! Nossa equipe confirma seu horário em até 1 dia útil pelos canais informados. Para adiantar, você também pode enviar este resumo para nós pelo WhatsApp 😉', 700);
+    renderChips(['Enviar resumo pelo WhatsApp|https://wa.me/5511988887070?text=' + encodeURIComponent('Olá! Vim pelo site da NUTRIVA e gostaria de confirmar meu agendamento:\n' + lines.join('\n').replace(/\*\*/g,'')),'Outro assunto']);
+  }
+}
+/* =====================================================
+   BOOT - eventos de interface
+   ===================================================== */
+var heroBtn = $('#heroChatBtn'), ctaBtn = $('#ctaChat');
+if(heroBtn) heroBtn.addEventListener('click', function(){ openBot(); });
+if(ctaBtn) ctaBtn.addEventListener('click', function(){ openBot(); });
+if(CHAT.launch) CHAT.launch.addEventListener('click', function(){ toggleBot(); });
+var chatCloseBtn = $('#chatClose');
+if(chatCloseBtn) chatCloseBtn.addEventListener('click', function(){ closeBot(); });
+if(CHAT.form){
+  CHAT.form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = CHAT.input.value.trim();
+    if(!v) return;
+    CHAT.input.value = '';
+    handleUser(v);
+  });
+}
+var topEl2 = $('#topBtn');
+window.addEventListener('scroll', function(){
+  if(topEl2) topEl2.classList.toggle('show', window.scrollY > 520);
+}, {passive:true});
+setTimeout(function(){
+  showToast('Olá! Precisa de ajuda? O NUTRIBOT está disponível para tirar dúvidas gerais.');
+}, 3500);
+
+})();
+</script>
+</body>
+</html>
